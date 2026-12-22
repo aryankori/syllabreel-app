@@ -1,0 +1,85 @@
+ Interdisciplinary Approaches to Research and Education
+ Master / AIRE
+ Digital Sciences
+
+
+
+
+Open source
+Teachers: Pierre Poulain
+
+Sessions: 10 sessions of 3 hours.
+
+Course Description
+The course is about open source, the third pillar of open science. Beyond that, it’s one step
+further toward reproducibility in science and a nice way to embrace collaborative work.
+This course will focus on both philosophical and technical aspects of open source, with a strong
+emphasis on collaboration.
+
+Course objective (Pedagogical objective)
+At the end of the course, the student should be able to:
+    ● Explain what open source is and how it contributes to open science.
+    ● Select an appropriate software license for an open-source project.
+    ● Explain what a version control system is and why it is an essential component of
+        open-source development.
+    ● Use git at the command line level.
+    ● Manage a project with issues, branches and pull requests on GitHub.
+    ● Format text with the Markdown syntax and document your project.
+
+The student will implement these objectives by collaboratively building an open-source, visual
+and interactive dashboard of the evolution of Covid-19 cases based on open data. The final
+result should be similar to the dashboard of WHO or Our World in Data.
+
+Syllabus
+    1. Introduction to Open source.
+    2. Version control with Git and GitHub.
+    3. Text formatting with Markdown.
+    4. Dashboarding project: setting up the working environment, understanding and exploring
+       the data, building the interactive dashboard.
+    5. Open-source software code archiving.
+
+
+
+
+                                                                                                 1
+ Interdisciplinary Approaches to Research and Education
+ Master / AIRE
+ Digital Sciences
+
+
+
+Evaluation
+   1. Manipulation with GitHub. Individual work. 25%. The student will create a Markdown file
+       on his or her computer, add some information and formatting, and then push this file to a
+       central repository on GitHub.
+   2. Dashboard Project. Group work. 35% (Peer evaluation + teacher evaluation). Students
+       will work in groups of 2 to 3 students. They will create an interactive dashboard of
+       Covid-19 cases and deaths for different countries based on open data. Students will use
+       the Python programming language, together with classical data analysis and
+       visualization libraries such as Pandas, Matplotlib and Plotly. The web application will be
+       created with Streamlit. Students will have about 5 sessions to complete this project.
+       Progress on the project will be showcased regularly. The project will be assessed by
+       other students and the teacher with a criterion-based evaluation grid.
+   3. Final writing assignment. Individual work. 40%. Students will have to answer a couple of
+       questions regarding their views and understanding of open source.
+
+Team work
+Most hands-on related to the project will be team-based. We expect all team members to
+contribute equally to the group. Collaboration between teams is also welcome.
+The composition of the teams will be determined by the pedagogical staff.
+
+Suggested Reading and materials
+   - The Mind behind Linux, 2016, TED Talk, 21’
+   - Revolution OS, 2001, documentary, 1h25’
+   - When it comes to reproducible science, Git is code for success, Perkel, 2018, Nature
+      blog.
+   - Git commands data scientists use on a day-to-day basis, blog post on useful git
+      commands
+   - Git and GitHub for Beginners - Crash Course, 1-hour video course on git and GitHub by
+      Gwen Faraday. It covers mostly everything.
+
+
+
+
+                                                                                              2
+

@@ -1,0 +1,14 @@
+[package]
+name = "syllabreel"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Command line tool: syllabus and exam date in, video list and day plan out."
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+syllabreel-core.workspace = true

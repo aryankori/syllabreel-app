@@ -1,0 +1,17 @@
+{
+  "institution": [
+    "nptel", "nptel noc iitm", "swayam", "swayam prabha", "cec", "egyankosh", "ncert", "vidya mitra", "epg pathshala",
+    "iit", "iim", "iisc", "iiser", "iift", "tiss", "delhi university", "jnu",
+    "mit opencourseware", "stanford", "stanford online", "yalecourses", "yale university", "harvard university", "harvard business school",
+    "harvard business review", "london school of economics", "lse", "oxford", "university of oxford", "cambridge university", "columbia university",
+    "university", "wharton school", "kellogg school of management", "insead", "nobel prize", "united nations", "undp", "unicef", "world bank",
+    "federal reserve bank", "reserve bank of india", "imf", "oecd", "khan academy", "khan academy india english"
+  ],
+  "educator": [
+    "crashcourse", "ted", "tedx talks", "ted ed", "marginal revolution university", "the school of life", "big think", "3blue1brown", "economics explained",
+    "jacob clifford", "edspira", "the organic chemistry tutor", "freecodecamp org", "academy4socialchange", "helpful professor explains",
+    "studyiq", "studyiq ias", "study iq education", "drishti ias english", "drishti ias", "sleepy classes ias", "sleepy classes", "vision ias", "unacademy upsc",
+    "shankar ias academy", "sociology classes by shibu", "ecoholics", "edukemy ias", "byju s ias", "sriram s ias", "sriram ias",
+    "gate smashers", "neso academy", "physics wallah", "dr vivek bindra", "philip kotler", "hubspot academy", "hubspot marketing", "professor wolters", "the marketing hub"
+  ]
+}
