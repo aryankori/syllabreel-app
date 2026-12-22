@@ -132,4 +132,4 @@ experiment. Every topic of the two example syllabi got a video (5 of 5 and 11 of
 
 ## Licence
 
-No licence: all rights reserved. The example syllabi are the exception: they come from documents under CC BY 4.0, see [fixtures/README.md](fixtures/README.md).
+MIT, see [LICENSE](LICENSE). The example syllabi are the exception: they come from documents under CC BY 4.0, see [fixtures/README.md](fixtures/README.md).
